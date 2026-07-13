@@ -1,0 +1,239 @@
+components/select/__tests__/index.test.js
+  s_0e0d1b1715657b::t_ae5fae16bf6591 208-238,242-252 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a5491d2715a6bb5d0e635f7","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Range":[208,238]},{"Range":[242,252]}]}]}
+  s_0e0d1b1715657b::t_9fe81239465b3d 239-241 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a54968d715a6bb5d0e63783","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Range":[239,241]}]}]}
+components/vc-select/Selector/index.tsx
+  s_0e0d1b1715657b::t_7284bf81e9e4e7 171-173,176-177,209 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a549569715a6bb5d0e6368c","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Range":[171,173]},{"Range":[176,177]},{"Single":209}]}]}
+components/vc-select/Selector/interface.ts
+  s_0e0d1b1715657b::t_5a3ad7c97d3570 24 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a549590715a6bb5d0e636c9","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Single":24}]}]}
+components/vc-select/Selector/MultipleSelector.tsx
+  s_0e0d1b1715657b::t_7970f40f2c217e 214-218 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a549570715a6bb5d0e636a8","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Range":[214,218]}]}]}
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "8aefcb37b031d22c1ddeda94f5bf0646d409d1f7",
+  "prompts": {},
+  "sessions": {
+    "s_0e0d1b1715657b": {
+      "agent_id": {
+        "tool": "trae",
+        "id": "6a548fd8715a6bb5d0e634ed",
+        "model": "gpt-5.5__max"
+      },
+      "human_author": "罗泽建 <luozejian@bytedance.com>"
+    }
+  },
+  "attestation_metadata": {
+    "components/select/__tests__/index.test.js": [
+      {
+        "hash": "s_0e0d1b1715657b::t_ae5fae16bf6591",
+        "line_ranges": [
+          {
+            "Range": [
+              208,
+              238
+            ]
+          },
+          {
+            "Range": [
+              242,
+              252
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a5491d2715a6bb5d0e635f7",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Range": [
+                  208,
+                  238
+                ]
+              },
+              {
+                "Range": [
+                  242,
+                  252
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "hash": "s_0e0d1b1715657b::t_9fe81239465b3d",
+        "line_ranges": [
+          {
+            "Range": [
+              239,
+              241
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a54968d715a6bb5d0e63783",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Range": [
+                  239,
+                  241
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "components/vc-select/Selector/MultipleSelector.tsx": [
+      {
+        "hash": "s_0e0d1b1715657b::t_7970f40f2c217e",
+        "line_ranges": [
+          {
+            "Range": [
+              214,
+              218
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a549570715a6bb5d0e636a8",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Range": [
+                  214,
+                  218
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "components/vc-select/Selector/index.tsx": [
+      {
+        "hash": "s_0e0d1b1715657b::t_7284bf81e9e4e7",
+        "line_ranges": [
+          {
+            "Range": [
+              171,
+              173
+            ]
+          },
+          {
+            "Range": [
+              176,
+              177
+            ]
+          },
+          {
+            "Single": 209
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a549569715a6bb5d0e6368c",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Range": [
+                  171,
+                  173
+                ]
+              },
+              {
+                "Range": [
+                  176,
+                  177
+                ]
+              },
+              {
+                "Single": 209
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "components/vc-select/Selector/interface.ts": [
+      {
+        "hash": "s_0e0d1b1715657b::t_5a3ad7c97d3570",
+        "line_ranges": [
+          {
+            "Single": 24
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a549590715a6bb5d0e636c9",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Single": 24
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "remote_transcripts": {
+    "s_0e0d1b1715657b": {
+      "tool": "trae",
+      "conversation_id": "6a548fd8715a6bb5d0e634ed",
+      "session_id": "6a548fd8715a6bb5d0e634ed",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_0e0d1b1715657b::t_5a3ad7c97d3570": {
+      "tool": "trae",
+      "conversation_id": "6a548fd8715a6bb5d0e634ed",
+      "session_id": "6a548fd8715a6bb5d0e634ed",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_0e0d1b1715657b::t_7284bf81e9e4e7": {
+      "tool": "trae",
+      "conversation_id": "6a548fd8715a6bb5d0e634ed",
+      "session_id": "6a548fd8715a6bb5d0e634ed",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_0e0d1b1715657b::t_7970f40f2c217e": {
+      "tool": "trae",
+      "conversation_id": "6a548fd8715a6bb5d0e634ed",
+      "session_id": "6a548fd8715a6bb5d0e634ed",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_0e0d1b1715657b::t_9fe81239465b3d": {
+      "tool": "trae",
+      "conversation_id": "6a548fd8715a6bb5d0e634ed",
+      "session_id": "6a548fd8715a6bb5d0e634ed",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_0e0d1b1715657b::t_ae5fae16bf6591": {
+      "tool": "trae",
+      "conversation_id": "6a548fd8715a6bb5d0e634ed",
+      "session_id": "6a548fd8715a6bb5d0e634ed",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    }
+  }
+}
